@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>Document</title>
+    <style>  
+    #Quizz1{
+        padding: 10px;
+    }
+.box1 {
+    text-align: center;
+    width: fit-content;
+    color:blue;
+}
+.box2{
+
+    border: 2px solid black;
+    width:fit-content;
+    
+}
+.box3{
+    border: 2px solid black;
+    width:fit-content;
+}
+.box4{
+    border: 2px solid black;
+    width:fit-content;
+}
+    </style>
+</head>
+<body>
+<div class="box1">
+<h1>Online SHOPPING Cart</h1>
+    </div>
+   
+
+<h3>PRODUCTS:</h3>
+
+<div id="Quizz1">
+<div class="box2">
+    <p>Laptop bag ............</p>
+    <p> RS.2000 .............    </p>
+    <input type="button" placeholder="Add to cart" value="Add to cart" style="background-color:blue; color:white;">
+
+
+</div>
+<br><br>
+<div class="box3">
+    <p>Headphones............</p>
+    <p> RS. 1500 .............    </p>
+    <input type="button" placeholder="Add to cart" value="Add to cart" style="background-color:blue; color:white;">
+    <p id="demo"></p>
+</div>
+<br><br>
+<div class="box4">
+    <p>Computer Mouse ............</p>
+    <p> RS.800 .............    </p>
+    <input type="button" placeholder="Add to cart" value="Add to cart" style="background-color:blue; color:white;">
+</div>
+</div>
+
+    <script>
+
+function box1(product, price) {
+document.getElementsByClassName("box1")[0].innerHTML="demo";
+}
+
+    </script>
+</body>
+</html>
